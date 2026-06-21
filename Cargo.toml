@@ -1,6 +1,3 @@
-[package]
-name = "constellation-pslice-encoder"
-version = "0.1.0"
-edition = "2024"
-
-[dependencies]
+[workspace]
+members = ["core", "bench", "sim"]
+resolver = "2"

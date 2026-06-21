@@ -1,0 +1,8 @@
+[package]
+name = "sim"
+version = "0.1.0"
+edition = "2021"
+description = "UDP attester-loss simulator for Constellation pslice reconstruction experiments."
+
+[dependencies]
+core = { path = "../core" }

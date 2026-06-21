@@ -1,0 +1,13 @@
+[package]
+name = "bench"
+version = "0.1.0"
+edition = "2021"
+description = "Criterion benchmarks comparing Constellation and Agave-style Reed-Solomon pslice operations."
+
+[dependencies]
+core = { path = "../core" }
+criterion = "0.5"
+
+[[bench]]
+name = "pslice_erasure"
+harness = false
